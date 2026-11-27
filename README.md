@@ -1,73 +1,38 @@
-# React + TypeScript + Vite
+# Flower BloomScroll
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive scroll-driven blooming flower experience built by **Dinesh** with React, TypeScript, Tailwind CSS, and HTML5 Canvas.
 
-Currently, two official plugins are available:
+Live demo: [b-dinesh9.github.io/flower-BloomScroll](https://b-dinesh9.github.io/flower-BloomScroll/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Highlights
 
-## React Compiler
+- **Scroll-Scrubbed Flower Animation**: Scrolling down smoothly drives the flower from closed bud to full bloom and back up again in reverse.
+- **Fast Progressive Sprite Loading**: Uses compact, interleaved WebP sprite sheets (`public/sprites/`) so the first interactive pass loads almost immediately and full 120-frame detail streams in the background with zero video-seeking lag.
+- **Floating Particles & Falling Petals**: Dual fixed HTML5 Canvas layers (`Particles` and `FallingPetals`) render drifting ambient particles and gently swaying petals.
+- **Responsive Dark Interface**: Fixed glass-free minimal header, scroll-revealed hero typography, and direct contact links.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- React 19 + TypeScript
+- Vite
+- Tailwind CSS 3
+- Lucide React
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Run Locally
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Build for production:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run build
 ```
+
+## Contact
+
+- **Author**: Dinesh
+- **Email**: [bdineshsai91826@gmail.com](mailto:bdineshsai91826@gmail.com)
+- **GitHub**: [github.com/B-DINESH9/flower-BloomScroll](https://github.com/B-DINESH9/flower-BloomScroll)
