@@ -18,6 +18,14 @@ Live demo: [b-dinesh9.github.io/flower-BloomScroll](https://b-dinesh9.github.io/
 - Tailwind CSS 3
 - Lucide React
 
+## Requirements
+
+- **Node.js**: `v20+` (CI builds on Node 20)
+- **Package Manager**: `npm` (dependencies are declared in [`package.json`](./package.json) and locked in [`package-lock.json`](./package-lock.json))
+- **Browser**: Any modern browser with HTML5 Canvas 2D, `createImageBitmap`, and WebP support
+
+For full runtime prerequisites, dependency versions, functional specifications, and deployment requirements, see [REQUIREMENTS.md](./REQUIREMENTS.md).
+
 ## Run Locally
 
 ```bash
